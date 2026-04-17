@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #36d1dc, #5b86e5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main box */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+}
+
+/* Form elements */
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background: #36d1dc;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2bb3bd;
+}
+
+/* Links section */
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #5b86e5;
+    font-size: 14px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+/* Center popup message */
+/* Wrapper to center message above container */
+.success-message {
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Message styling */
+.success-message {
+    background-color: #e6ffe6;
+    color: #2e7d32;
+    padding: 12px 20px;
+    border: 1px solid #2e7d32;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
