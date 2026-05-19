@@ -1,0 +1,178 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* TOP BAR */
+
+.topbar{
+    width:100%;
+    height:70px;
+    background:white;
+    border-bottom:1px solid #e5e5e5;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 30px;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    z-index:1000;
+}
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    text-decoration:none;
+    color:inherit;
+}
+
+.logo-section span{
+    color:#2563eb;
+    font-size:22px;
+    font-weight:600;
+
+    text-decoration:none;
+}
+
+.logo{
+    width:28px;
+    height:28px;
+}
+
+
+
+.language{
+    font-size:16px;
+    font-weight:500;
+}
+
+/* MAIN */
+
+.main-container{
+    width:100%;
+    min-height:calc(100vh - 70px);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:110px 20px 20px;
+}
+/* CARD */
+
+.login-card{
+    width:100%;
+    max-width:470px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+}
+
+/* TITLE */
+
+.login-card h1{
+    font-size:42px;
+    font-weight:500;
+
+    margin-bottom:30px;
+}
+
+
+/* INPUT */
+
+.input-field{
+    width:100%;
+    height:52px;
+
+    border:1px solid #ddd;
+    border-radius:10px;
+
+    padding:0 16px;
+
+    font-size:16px;
+
+    margin-bottom:20px;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn{
+    width:100%;
+    height:52px;
+
+    border:none;
+    border-radius:40px;
+
+    background:#2563eb;
+
+    font-size:16px;
+    font-weight:600;
+    color:white;
+
+    cursor:pointer;
+
+    margin-top:10px;
+
+    transition:0.2s;
+}
+
+.login-btn:hover{
+    opacity:0.9;
+}
+
+
+
+/* LINKS */
+
+.bottom-links{
+    margin-top:25px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:10px;
+}
+
+.bottom-links a{
+    text-decoration:none;
+    color:#2563eb;
+    font-size:15px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+    .login-card{
+        padding:30px 22px;
+    }
+
+    .login-card h1{
+        font-size:34px;
+    }
+
+    .topbar{
+        padding:0 20px;
+    }
+
+    .logo-section span{
+        font-size:20px;
+    }
+
+}
